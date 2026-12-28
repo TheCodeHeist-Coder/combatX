@@ -1,4 +1,4 @@
-# Spidder
+# CombatX
 
 Real-time competitive coding battles.
 
@@ -9,8 +9,25 @@ passed-count when the clock runs out takes it.
 The server is authoritative throughout. Opponents never see each other's code —
 only a passed-count — and the hidden tests never reach a client.
 
+Rooms can be created for 1v1, 2v2, 3v3 or 4v4. Solutions are written in Python
+for now.
+
 ---
 
+## Quick start
+
+You need Docker with the Compose plugin. Nothing else.
+
+```bash
+git clone https://github.com/TheCodeHeist-Coder/combatX.git
+cd combatX
+docker compose up --build
+```
+
+Then open <http://localhost:3001>. The first build takes a few minutes. To run
+it without Docker, or if a port is already in use, see [SETUP.md](SETUP.md).
+
+---
 
 ### Documentation
 
@@ -25,7 +42,7 @@ Or read **[all three combined](docs/spidder-documentation.pdf)**. Sources live i
 
 ---
 
-## Why Spidder exists
+## Why CombatX exists
 
 ### The problem
 
@@ -138,8 +155,8 @@ the code. Registering is optional and unlocks what needs a lasting identity —
 ranked matchmaking, leagues, and progression. Guests are barred from ranked on
 purpose: a rating that vanishes with a token is one nobody can be held to.
 
-Modes run from 1v1 up to 4v4. **1v1 ships today**; the larger team modes are
-modelled end-to-end and gated in the UI.
+Room-code battles run from 1v1 up to 4v4. The host picks the mode when creating
+the room, and the lobby opens that many seats on each side.
 
 ---
 
@@ -261,7 +278,7 @@ because it arrived over a channel that was trusted a moment ago.
 ## Project structure
 
 ```
-spidder/
+combatX/
 ├── apps/
 │   ├── web/            Next.js frontend
 │   ├── admin/          Next.js operations console (not yet containerised)
@@ -357,7 +374,7 @@ Both are idempotent and gated behind healthchecks.
 
 **Working end to end:**
 
-- **1v1 battles** — guest auth, lobby, live scoring, sandboxed judging,
+- **Room-code battles** — 1v1 to 4v4, guest auth, lobby, live scoring, sandboxed judging,
   instant-win and timeout outcomes, persisted results
 - **Ranked matchmaking** — Glicko-2 rating, server-paired opponents only, so
   the ladder cannot be farmed from a private room
@@ -370,7 +387,7 @@ Both are idempotent and gated behind healthchecks.
 
 **Not yet:**
 
-- Team modes 2v2–4v4 are modelled across the schema, protocol and rules, but
-  gated in the UI pending a lobby flow for larger rosters
+- Python is the only language the sandbox installs. JavaScript, C++ and Java are
+  defined in the protocol but not provisioned yet
 - `apps/admin` has no production Dockerfile, so the operations console runs
   only in development. Its API lives in `http-api` and is deployed
