@@ -25,7 +25,7 @@ import {
  */
 
 /** The public source. Named once so the bar and the footer cannot drift. */
-const REPO_URL = "https://github.com/TheCodeHeist-Coder/Spidder";
+const REPO_URL = "https://github.com/TheCodeHeist-Coder/combatX";
 
 interface NavItem {
   label: string;
@@ -379,7 +379,7 @@ function SiteFooter() {
                 className="font-mono text-[1.25rem] font-black uppercase tracking-[0.12em]"
                 style={{ color: "#f5f7fb" }}
               >
-                SPIDDER
+                COMBATX
               </span>
             </div>
 
@@ -686,7 +686,7 @@ function SiteFooter() {
           <div>
             © 2026{" "}
             <span style={{ color: "#ff8a3d" }}>
-              SPIDDER
+              COMBATX
             </span>
             . All rights reserved.
           </div>

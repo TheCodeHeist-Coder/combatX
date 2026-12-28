@@ -1,6 +1,6 @@
 # Setup
 
-Two ways to run Spidder:
+Two ways to run CombatX:
 
 - **[Docker](#option-a--docker-recommended)** — one command, nothing to install. Best for just running it.
 - **[Local](#option-b--local-no-docker)** — run the apps on your host with hot reload. Best for day-to-day development.
@@ -17,8 +17,8 @@ no pnpm, no Postgres.
 ### Run it
 
 ```bash
-git clone https://github.com/TheCodeHeist-Coder/Spidder.git spidder
-cd spidder
+git clone https://github.com/TheCodeHeist-Coder/combatX.git
+cd combatX
 docker compose up --build
 ```
 
@@ -93,8 +93,8 @@ applies to `POSTGRES_PORT` and `PISTON_PORT`.
 ### 1. Install
 
 ```bash
-git clone https://github.com/TheCodeHeist-Coder/Spidder.git spidder
-cd spidder
+git clone https://github.com/TheCodeHeist-Coder/combatX.git
+cd combatX
 corepack enable
 pnpm install
 ```

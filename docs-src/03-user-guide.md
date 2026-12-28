@@ -1,19 +1,19 @@
 # User Guide
 
-**Spidder** — real-time competitive coding battles  
+**CombatX** — real-time competitive coding battles  
 Document 3 of 3 · [Technical Approach](01-technical-approach.md) · [Why/What/How](02-why-what-how.md)
 
 ---
 
-## Part 1 — Running Spidder
+## Part 1 — Running CombatX
 
 ### Start it
 
 You need **Docker** and nothing else.
 
 ```bash
-git clone <repo-url> spidder
-cd spidder
+git clone https://github.com/TheCodeHeist-Coder/combatX.git
+cd combatX
 docker compose up --build
 ```
 

@@ -170,7 +170,7 @@ def main() -> int:
         tmp_md.write_text(merged, encoding="utf-8")
         try:
             pdf = convert(tmp_md, chrome, DOCS)
-            final = DOCS / "spidder-documentation.pdf"
+            final = DOCS / "combatX-documentation.pdf"
             pdf.replace(final)
             print(
                 f"  {'(all three)':<32} -> {final.name}  "

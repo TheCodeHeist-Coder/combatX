@@ -37,7 +37,7 @@ it without Docker, or if a port is already in use, see [SETUP.md](SETUP.md).
 | **[Why, What & How](docs/02-why-what-how.pdf)** (PDF) | The problem, the audience, and why the design follows |
 | **[User Guide](docs/03-user-guide.pdf)** (PDF) | Running it, hosting a battle, playing, troubleshooting |
 
-Or read **[all three combined](docs/spidder-documentation.pdf)**. Sources live in
+Or read **[all three combined](docs/combatX-documentation.pdf)**. Sources live in
 [`docs-src/`](docs-src/); regenerate with `python3 scripts/make-docs-pdf.py --combined`.
 
 ---
